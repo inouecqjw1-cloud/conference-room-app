@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "booking-app-server-467805",
+  "private_key_id": "0487fdec5b8386816a2550eff9c6e7986de439a2",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCbPHPoM4pnTcaC\nEWWOSl1yEMDsxfTgrbNXgQuZHzO8iYYo1uSx35yOb/qIeB2Qv5wnAN1QywlS9Vaz\n5mbtkpplGGBTa+kMpJBztMQAZihyGFqSmUCz5LnZstdRupVybu7vyos81ZkvEdiC\ntujCOQMdx2y41ES/GDnJiD1BAIWvUIvLqiy5lDvqfEe5sGj3gbwIwzMyBhofzq5d\noRk1YbkdYJMXUrqv62ZV+ZoF0w1TKKD3+p5sVVCb14dnej55hQewQBP1okoSzvor\n9bLjVCM/9Mvbc+zg4EZI8rixChaSCeayke3gO1ZZ8/zlT3YjuIRSHl5xqP9p0y0e\nttfQ39MLAgMBAAECggEAMqsdrem8wBErvOKOwk3ViFidj+rhDcDEa8hMD9OWYHCG\n4Kebh89T204DeS2zgL556mUm16sdxP0dKqUGbX7PdDXrou7y51SDbbDP1M2DYBJA\n5d6ttsnuO3dbPmrnQq2gwZXbsqSJVkq935RyDorrUHn6K63lLnZqzjPwwlm4SMtA\nYwuW4gUvkkCa/Kxa8vvG6JmD8XRgyiLxKpAZtiAi/QoyDDUOHw26tYrcNsKZ35y1\nFAopOs3lrayC/nnioOxY7Xh6A1S6wKTyvHaiH0gMX3YvAWHO+M/1CAMjxGdIHxEY\n0jIHN7Us94LCf+GI7FfbdHe13HdoiGt2dcLCI0YXGQKBgQDHXMOnyM7dH903aiv4\nZFXtnZcHsxJPS4POBFCGqP10VZhXtUQRjMZ9aaMbXzNJcwh+rPfvK7U75IhTwnLt\ni+zqcDHKT5g+ggEXwkT43/I6QALuo99fIiYr8u9cEsNd8ChO+8j36L2zR3pRKPI7\nrzK0YZeg/52wsm+xMit0JXWGpwKBgQDHVnmK8OPMA9Yo78vFfkdknr9/RRKqeXw0\nEYqi3px6t2uQvlOdRqp7z5Wy5Or8d8vr2u46iEk85YazH8tPH482TPnddp1RbaWY\nxV69v4YavkJ4/kT5/ziy1AGqPvQN6+82ka/lRmmnqNcQ9mUX6wFMARl7wMCOu76w\n4+CWl3BA/QKBgFecs7tLq2VP+Ia+2P37Eiwvgkz27Ef+trjV+pGDOIdkimOZHIXd\n6Oj6gJyp1L8ll4kb+IWaHrZoc2Tj4l/0izRoA+mV2yE1PsezL150BF6G/QLk72g+\neKn9xCUhdcwVm5FCY4pXNO7RrbZ3GSUTlGPjM6CkVSdu81ja5G/RenmnAoGAdrCI\nojAYkutd4vYVELzF6aWUREVufc7kI2SmdZ+y8GayR3br9mOTMzFA40nmmPkDlKXA\n310yrm3ELHer6KrT7PMce78aoNd2mGY8qSKWyOmsTrqne2t56RDPBP2C958ZyhYo\n841fb5Laq6DqRLmLBiRJdiQpA1PKkSy+FyyIjEkCgYEAhVaamHorXmoyzblwAa+z\nmf38BRtA6D/Dp9V4cnGyx6arZouCIyTJcolpXw5HaaUqmL/WYLNmElrR5tRveZd9\nEPs3vbG+IGCNMm0IOgn36OEc+Mhk59Yf7/zaZkPyywiXcsG2cWt4ZtHqJXaXDZPS\nsWtLDAQ0Jh7eIzRpsLLx6Lc=\n-----END PRIVATE KEY-----\n",
+  "client_email": "booking-app-server@booking-app-server-467805.iam.gserviceaccount.com",
+  "client_id": "104406678201804730264",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/booking-app-server%40booking-app-server-467805.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
